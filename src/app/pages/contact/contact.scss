@@ -1,0 +1,6 @@
+.contact { display: grid; gap: 12px; max-width: 640px; }
+.field {
+  width: 100%; padding: 12px 14px; border-radius: 12px;
+  border: 1px solid var(--line); background: #0e0e15; color: var(--fg);
+}
+.field::placeholder { color: var(--muted); }

@@ -1,0 +1,13 @@
+main { padding-block: 28px 64px; }
+
+.footer {
+  border-top: 1px solid var(--line);
+  background: color-mix(in oklch, var(--card) 85%, transparent);
+  backdrop-filter: blur(6px);
+  position: sticky;
+  top: 100%;
+}
+.footer__inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; padding-block: 20px; color: var(--muted);
+}

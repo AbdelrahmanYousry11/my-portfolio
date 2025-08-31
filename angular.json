@@ -60,6 +60,9 @@
           "defaultConfiguration": "production"
         },
         "serve": {
+          "options": {
+    "port": 8080
+  },
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
@@ -92,5 +95,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "8c820309-6e21-4b4a-abf1-9d725c5d4e3b"
   }
 }
